@@ -1,0 +1,5 @@
+interface:
+  display_name: "叙事精剪工作流"
+  short_description: "融合镜头组接、声音和逐句包装，支持横屏竖屏双向适配与精剪交付"
+  default_prompt: "用 $story-editing-workflow 按我的素材出剪辑表，写清横屏和竖屏的构图、字幕与声音验收。"
+

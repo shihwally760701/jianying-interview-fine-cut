@@ -1,0 +1,4 @@
+interface:
+  display_name: "一条Yit人物与生活短片剪辑"
+  short_description: "研究人物原话、空间叙事和动作组接，并用用户素材剪成纪录短片"
+  default_prompt: "用 $yit-editing-style 把我提供的采访、动作和空间素材剪成一段人物纪录短片。"
