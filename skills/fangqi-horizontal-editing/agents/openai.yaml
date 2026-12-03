@@ -1,0 +1,4 @@
+interface:
+  display_name: "房琪橫版剪輯"
+  short_description: "用房琪 16:9 樣片的空間、同期聲、節奏與字卡方法剪輯文旅和地方人物"
+  default_prompt: "用 $fangqi-horizontal-editing 把我的素材剪成 16:9 橫版短片，按原話和地點排景別、剪點及可編輯文字。"

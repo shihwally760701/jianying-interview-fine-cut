@@ -1,0 +1,4 @@
+interface:
+  display_name: "房琪旅行剪輯選版"
+  short_description: "依成片畫幅選用房琪竪版或橫版剪輯 Skill，查原片證據與共用文案方法"
+  default_prompt: "用 $fangqi-travel-editing 根據發布方式選擇竪版或橫版剪輯。"

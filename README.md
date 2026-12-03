@@ -1,6 +1,6 @@
 # 视频剪辑技能合集
 
-这里收录 8 个可以独立调用的 Codex 剪辑技能。根据素材和交付选一个主技能。结合手法时，先确定人物、事件或空间哪一项承担叙事，再选其他技能补足工序、声音或视觉表达。
+这里收录 14 个自行整理的 Codex 剪辑与制作 Skill。根据素材和交付选一个主技能。结合手法时，先确定人物、事件或空间哪一项承担叙事，再选其他技能补足工序、声音或视觉表达。
 
 | 技能 | 适用场景 |
 | --- | --- |
@@ -12,18 +12,26 @@
 | [`$qiuzhi-explainer-editing`](skills/qiuzhi-explainer-editing/SKILL.md) | 知识口播、录屏教程、案例和故事的视觉与声音设计。 |
 | [`$story-editing-workflow`](skills/story-editing-workflow/SKILL.md) | 内容取舍、叙事精剪、横竖画幅、可编辑工程交付。 |
 | [`$jianying-interview-edit`](skills/jianying-interview-edit/SKILL.md) | 访谈删留、气口、双机位同步、字幕、花字和剪映草稿。 |
+| [`$fangqi-vertical-editing`](skills/fangqi-vertical-editing/SKILL.md) | 房琪 9:16 旅游剪辑，含满幅、横幅内嵌、手机字幕和可编辑 ASS 模板。 |
+| [`$fangqi-horizontal-editing`](skills/fangqi-horizontal-editing/SKILL.md) | 房琪 16:9 旅拍与人物故事，含横向空间、同期声、章节和可编辑 ASS 模板。 |
+| [`$fangqi-travel-editing`](skills/fangqi-travel-editing/SKILL.md) | 房琪剪辑选版入口，按成片画幅选择竖版、横版或双版本流程。 |
+| [`$zhinan-vertical-editing`](skills/zhinan-vertical-editing/SKILL.md) | 财经与知识竖屏口播，按原始证据安排主持、资料窗口、逐项图解和花字。 |
+| [`$shu-laoshi-editing`](skills/shu-laoshi-editing/SKILL.md) | 商业口播和案例讲述，安排叙事、镜头、字幕与验收。 |
+| [`$pyjianyingdraft`](skills/pyjianyingdraft/SKILL.md) | 剪映专业版可编辑草稿工作流，含项目、轨道、素材、时间线与验收。 |
 
 ## 安装和选用
 
 在 Codex 中使用 `$skill-installer`，提供仓库和所需的技能目录。例如：
 
 ```text
-用 $skill-installer 从 shihwally760701/jianying-interview-fine-cut 安装 skills/cctv-documentary-editing 和 skills/yit-editing-style。
+用 $skill-installer 从 shihwally760701/jianying-interview-fine-cut 安装 skills/fangqi-vertical-editing 和 skills/fangqi-horizontal-editing。
 ```
 
 ```text
 用 $yit-editing-style 剪一条人物纪录短片。用 $cctv-documentary-editing 处理地理镜头和工序组接。交付可编辑的剪映工程。
 ```
+
+房琪两个画幅的 Skill 可分别安装。若也想使用选版入口，再安装 `skills/fangqi-travel-editing`。
 
 逐帧扫描脚本需要 Python 3、FFmpeg 和 ffprobe。可编辑剪映工程需要当前电脑能访问剪映草稿与媒体。拉片笔记附公开原片链接和抽查范围。剪辑时可用自己的素材复用这些方法。
 

@@ -1,0 +1,33 @@
+[Script Info]
+Title: 房琪橫版剪輯文字範本
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CaptionFull,Microsoft JhengHei,44,&H00FFFFFF,&H00FFFFFF,&H780E0E0E,&H00000000,0,0,0,0,100,100,1,0,1,2.5,0,2,144,144,80,1
+Style: CaptionBand,Microsoft JhengHei,42,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,144,144,36,1
+Style: PersonName,DFKai-SB,56,&H00FFFFFF,&H00FFFFFF,&H7A101010,&H00000000,0,0,0,0,100,100,2,0,1,1.5,0,7,0,0,0,1
+Style: PersonRole,Microsoft JhengHei,31,&H00FFFFFF,&H00FFFFFF,&H700E0E0E,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,7,0,0,0,1
+Style: Chapter,DFKai-SB,110,&H00FFFFFF,&H00FFFFFF,&H9D1C1C1C,&H00000000,0,0,0,0,100,100,6,0,1,2,0,5,0,0,0,1
+Style: ChapterDetail,Microsoft JhengHei,30,&H00EEEEEE,&H00EEEEEE,&H650E0E0E,&H00000000,0,0,0,0,100,100,4,0,1,1.5,0,5,0,0,0,1
+Style: WordAccent,Microsoft JhengHei,76,&H009DD2F3,&H009DD2F3,&H991A1713,&H00000000,-1,0,0,0,100,100,2,0,1,2.7,0,5,0,0,0,1
+Style: Shape,Microsoft JhengHei,18,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:12.00,Shape,,0,0,0,,把示例文字及入出點換成自己的素材。滿幅 CaptionFull 和底黑帶 CaptionBand 請依版型選一種。
+Dialogue: 2,0:00:00.60,0:00:03.50,CaptionFull,旁白,0,0,0,,船沒來的時候，大家在這裡等什麼？
+Dialogue: 1,0:00:01.00,0:00:03.50,Shape,姓名卡圖形,0,0,0,,{\an7\pos(168,746)\bord0\shad0\1c&H75AEF1&\fad(150,160)\p1}m 0 48 l 15 0 20 0 5 48{\p0}
+Dialogue: 2,0:00:01.00,0:00:03.50,PersonName,可編輯姓名,0,0,0,,{\pos(192,734)\fad(150,160)}林阿姨
+Dialogue: 2,0:00:01.10,0:00:03.50,PersonRole,可編輯身分,0,0,0,,{\pos(192,807)\fad(150,160)}在渡口工作的居民
+Dialogue: 1,0:00:03.82,0:00:06.60,Chapter,留白位置的章節字,0,0,0,,{\pos(545,357)\fad(320,200)}河岸往事
+Dialogue: 1,0:00:04.03,0:00:06.60,ChapterDetail,章節副行,0,0,0,,{\pos(545,444)\fad(270,200)}第一班船以前
+Dialogue: 0,0:00:06.74,0:00:11.30,Shape,可選字幕帶,0,0,0,,{\an7\pos(0,982)\bord0\shad0\1c&H000000&\p1}m 0 0 l 1920 0 1920 98 0 98{\p0}
+Dialogue: 2,0:00:06.80,0:00:09.40,CaptionBand,人物原聲,0,0,0,,有人專程來這裡坐一趟，看兩岸的燈。
+Dialogue: 2,0:00:08.15,0:00:09.30,WordAccent,現場口語重點,0,0,0,,{\pos(1470,633)\fscx96\fscy96\t(0,140,\fscx100\fscy100)\fad(90,130)}等船
+Dialogue: 2,0:00:09.40,0:00:11.30,CaptionBand,人物原聲,0,0,0,,我最早記得的路，是水上的那一段。
+Comment: 0,0:00:11.30,0:00:12.00,Chapter,直排備用,0,0,0,,{\pos(285,356)}渡\N口

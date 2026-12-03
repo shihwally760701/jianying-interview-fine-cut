@@ -1,0 +1,4 @@
+interface:
+  display_name: "直男财经竖屏剪辑研究"
+  short_description: "用本人镜头、新闻证据与逐项图解剪出可编辑的竖屏解说片"
+  default_prompt: "用 $zhinan-vertical-editing 给我自己的声音和画面做 9:16 解说剪辑。"
