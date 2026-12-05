@@ -1,6 +1,6 @@
 # 视频剪辑技能合集
 
-这里收录 14 个自行整理的 Codex 剪辑与制作 Skill。根据素材和交付选一个主技能。结合手法时，先确定人物、事件或空间哪一项承担叙事，再选其他技能补足工序、声音或视觉表达。
+这里收录 15 个自行整理的 Codex 剪辑与制作 Skill。根据素材和交付选一个主技能。结合手法时，先确定人物、事件或空间哪一项承担叙事，再选其他技能补足工序、声音或视觉表达。
 
 | 技能 | 适用场景 |
 | --- | --- |
@@ -18,6 +18,7 @@
 | [`$zhinan-vertical-editing`](skills/zhinan-vertical-editing/SKILL.md) | 财经与知识竖屏口播，按原始证据安排主持、资料窗口、逐项图解和花字。 |
 | [`$shu-laoshi-editing`](skills/shu-laoshi-editing/SKILL.md) | 商业口播和案例讲述，安排叙事、镜头、字幕与验收。 |
 | [`$pyjianyingdraft`](skills/pyjianyingdraft/SKILL.md) | 剪映专业版可编辑草稿工作流，含项目、轨道、素材、时间线与验收。 |
+| [`$mackenzie-william-editing`](skills/mackenzie-william-editing/SKILL.md) | 生活与旅行 Vlog、ASMR、多器材混剪、航拍和 360° 重取景，含横版与竖版流程。 |
 
 ## 安装和选用
 
